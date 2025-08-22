@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--
+      This portfolio is designed to be fully responsive, looking great on
+      both mobile and desktop screens. We're using Tailwind CSS for a clean,
+      modern, and highly customizable design.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adeyemi Emmanuel | Web Developer</title>
+
+    <!-- Tailwind CSS is loaded from a CDN for a zero-setup styling solution -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!--
+      We're using the Inter font from Google Fonts and a popular icon library
+      for professional icons instead of emojis.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" xintegrity="sha512-iecdLpI4zS5o3z5o3lFp4t4r9ZqP5aXjGkGz4V5t7i9yU9+e4c5b1u5O6l4e3a+v4p5p6A9l+e3QG8h2z5o5v5" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        /*
+          This CSS sets the default font, a smooth scroll behavior, and defines
+          a custom keyframe for a subtle fade-in animation.
+        */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-900 text-gray-200 antialiased">
+
+    <!--
+      Sticky Navigation Bar
+      This bar stays at the top of the page, providing easy access to all
+      sections of the portfolio.
+    -->
+    <nav class="sticky top-0 z-50 bg-gray-900 bg-opacity-90 backdrop-blur-md shadow-lg py-4 transition-all duration-300">
+        <div class="container mx-auto flex justify-between items-center px-4 md:px-8">
+            <a href="#about" class="text-xl font-bold text-indigo-400 hover:text-indigo-300 transition-colors duration-300">
+                A.E.
+            </a>
+            <div class="flex space-x-6 text-sm font-medium">
+                <a href="#about" class="hover:text-indigo-400 transition-colors duration-300">About</a>
+                <a href="#skills" class="hover:text-indigo-400 transition-colors duration-300">Skills</a>
+                <a href="#experience" class="hover:text-indigo-400 transition-colors duration-300">Experience</a>
+                <a href="#education" class="hover:text-indigo-400 transition-colors duration-300">Education</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container mx-auto px-4 py-8 md:px-8 lg:px-12">
+
+        <!-- Header Section -->
+        <header class="flex flex-col md:flex-row items-center justify-center text-center md:text-left mb-16 py-12 bg-gray-800 rounded-3xl shadow-2xl animate-fadeIn" style="animation-delay: 0.1s;">
+            <!-- Your professional headshot -->
+            <img src="/Snapchat-2144158544.jpg" alt="Adeyemi Emmanuel" class="w-48 h-48 rounded-full shadow-lg border-4 border-indigo-500 mb-6 md:mr-8 md:mb-0 object-cover transform hover:scale-105 transition-transform duration-300">
+            <div class="flex flex-col items-center md:items-start">
+                <h1 class="text-5xl md:text-6xl font-bold text-white mb-2 leading-tight">Adeyemi Emmanuel</h1>
+                <h2 class="text-2xl md:text-3xl font-medium text-indigo-400">Web Developer / General Manager</h2>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-6 text-gray-400">
+                    <!-- Email copy button -->
+                    <button id="copy-email-btn" class="flex items-center space-x-2 p-2 rounded-full hover:bg-gray-700 transition-colors duration-300 group">
+                        <i class="fa-solid fa-envelope text-lg text-indigo-400 group-hover:text-white"></i>
+                        <span class="text-sm">adeyemiemmanuel697@gmail.com</span>
+                    </button>
+                    <!-- Phone number copy button -->
+                    <button id="copy-phone-btn" class="flex items-center space-x-2 p-2 rounded-full hover:bg-gray-700 transition-colors duration-300 group">
+                        <i class="fa-solid fa-phone text-lg text-indigo-400 group-hover:text-white"></i>
+                        <span class="text-sm">09021155480</span>
+                    </button>
+                    <!-- LinkedIn button -->
+                    <a href="https://www.linkedin.com/in/adeyemi-emmanuel-33876837a" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 p-2 rounded-full hover:bg-gray-700 transition-colors duration-300 group">
+                        <i class="fa-brands fa-linkedin text-lg text-indigo-400 group-hover:text-white"></i>
+                        <span class="text-sm">LinkedIn Profile</span>
+                    </a>
+                    <!-- Facebook button -->
+                    <a href="https://www.facebook.com/ademma11" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 p-2 rounded-full hover:bg-gray-700 transition-colors duration-300 group">
+                        <i class="fa-brands fa-facebook text-lg text-indigo-400 group-hover:text-white"></i>
+                        <span class="text-sm">Facebook Profile</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content with sections -->
+        <main class="space-y-16">
+
+            <!-- About Me Section -->
+            <section id="about" class="bg-gray-800 p-8 rounded-3xl shadow-xl animate-fadeIn" style="animation-delay: 0.3s;">
+                <h3 class="text-3xl font-bold text-white mb-4">About Me</h3>
+                <p class="text-gray-400 leading-relaxed mb-4">
+                    I am a passionate and detail-oriented web developer with a strong foundation in building responsive and user-friendly interfaces. I excel at translating creative concepts into functional digital solutions and thrive in collaborative team environments.
+                </p>
+                <div class="border-t border-gray-700 pt-4">
+                    <p class="font-semibold text-gray-300">My Role at Infinity Company: <span class="font-normal text-indigo-400">Frontend Developer & General Manager</span></p>
+                    <p class="mt-2 text-gray-400">
+                        My passion lies in creating seamless user experiences, optimizing the performance of web applications, and exploring new technologies to solve real-world problems.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Skills & Expertise Section -->
+            <section id="skills" class="bg-gray-800 p-8 rounded-3xl shadow-xl animate-fadeIn" style="animation-delay: 0.5s;">
+                <h3 class="text-3xl font-bold text-white mb-6">Skills & Expertise</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-300 mb-2">Technical Skills</h4>
+                        <ul class="list-none space-y-2 text-gray-400">
+                            <li class="flex items-center"><i class="fa-solid fa-code text-indigo-400 mr-3"></i>HTML5, CSS3, JavaScript (ES6+)</li>
+                            <li class="flex items-center"><i class="fa-solid fa-palette text-indigo-400 mr-3"></i>Tailwind CSS, Bootstrap</li>
+                            <li class="flex items-center"><i class="fa-solid fa-cubes text-indigo-400 mr-3"></i>API integration</li>
+                            <li class="flex items-center"><i class="fa-solid fa-git-alt text-indigo-400 mr-3"></i>Git & GitHub</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-300 mb-2">Soft Skills</h4>
+                        <ul class="list-none space-y-2 text-gray-400">
+                            <li class="flex items-center"><i class="fa-solid fa-users text-indigo-400 mr-3"></i>Team collaboration</li>
+                            <li class="flex items-center"><i class="fa-solid fa-comments text-indigo-400 mr-3"></i>Effective communication</li>
+                            <li class="flex items-center"><i class="fa-solid fa-chart-line text-indigo-400 mr-3"></i>Problem-solving</li>
+                            <li class="flex items-center"><i class="fa-solid fa-lightbulb text-indigo-400 mr-3"></i>Creativity</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Infinity Company Experience Section -->
+            <section id="experience" class="bg-gray-800 p-8 rounded-3xl shadow-xl animate-fadeIn" style="animation-delay: 0.7s;">
+                <h3 class="text-3xl font-bold text-white mb-6">Infinity Company Experience</h3>
+                <div class="bg-gray-700 p-6 rounded-2xl border border-gray-600 hover:border-indigo-500 transition-colors duration-300">
+                    <h4 class="text-xl font-semibold text-gray-300 mb-2">General Manager</h4>
+                    <p class="text-gray-400 mb-4">
+                        My role combined leadership and technical expertise to drive project success.
+                    </p>
+                    
+                    <h5 class="text-lg font-semibold text-white mb-2 mt-6">Project: Modernizing Company Website</h5>
+                    <div class="bg-gray-800 p-4 rounded-lg">
+                        <ul class="list-none space-y-2 text-gray-400">
+                            <li><span class="font-semibold text-gray-300">Situation:</span> The company required a modern, responsive website to significantly increase its online presence.</li>
+                            <li><span class="font-semibold text-gray-300">Task:</span> I was responsible for leading the design and development of the new user interface as the General Manager and lead Frontend Developer.</li>
+                            <li><span class="font-semibold text-gray-300">Action:</span> I directed a team of developers, effectively delegated tasks, implemented a user-focused design strategy, and ensured all project milestones were met on schedule.</li>
+                            <li><span class="font-semibold text-gray-300">Result:</span> The project was delivered on time, leading to a remarkable **30% increase in the client’s web traffic** within the first month.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education & Certifications Section -->
+            <section id="education" class="bg-gray-800 p-8 rounded-3xl shadow-xl animate-fadeIn" style="animation-delay: 0.9s;">
+                <h3 class="text-3xl font-bold text-white mb-6">Education & Certifications</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-300">Bachelor’s Degree in Computer Engineering</h4>
+                        <p class="text-gray-400">[Your University Name] | <span class="font-medium">2023 - [Expected Year]</span></p>
+                        <p class="text-sm text-gray-500 mt-1">Specialization: Software and Web Development</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-semibold text-gray-300">Certifications</h4>
+                        <ul class="list-none space-y-2 text-gray-400">
+                            <li class="flex items-center"><i class="fa-solid fa-medal text-indigo-400 mr-3"></i>Certificate in Frontend Development</li>
+                            <li class="flex items-center"><i class="fa-solid fa-trophy text-indigo-400 mr-3"></i>Git & GitHub Mastery</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 text-sm mt-16 py-8 border-t border-gray-700">
+            <p>&copy; 2025 INFINITY COMPANY. All rights reserved.</p>
+            <!-- Toast message for copy to clipboard -->
+            <div id="copy-toast" class="fixed bottom-4 left-1/2 -translate-x-1/2 bg-gray-700 text-white px-4 py-2 rounded-full shadow-lg transition-opacity duration-300 opacity-0 pointer-events-none">
+                Copied to clipboard!
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        // Get the buttons and the toast message element
+        const copyEmailBtn = document.getElementById('copy-email-btn');
+        const copyPhoneBtn = document.getElementById('copy-phone-btn');
+        const copyToast = document.getElementById('copy-toast');
+
+        // Function to show the toast message
+        function showToast() {
+            copyToast.style.opacity = 1;
+            copyToast.style.pointerEvents = 'auto';
+            setTimeout(() => {
+                copyToast.style.opacity = 0;
+                copyToast.style.pointerEvents = 'none';
+            }, 2000); // Hide the toast after 2 seconds
+        }
+
+        // Function to copy text to the clipboard and show the toast
+        function copyText(text) {
+            try {
+                // This is a reliable method for copying text to the clipboard
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast();
+            } catch (err) {
+                console.error('Failed to copy text: ', err);
+            }
+        }
+
+        // Event listeners for the copy buttons
+        copyEmailBtn.addEventListener('click', () => {
+            copyText('adeyemiemmanuel697@gmail.com');
+        });
+
+        copyPhoneBtn.addEventListener('click', () => {
+            copyText('09021155480');
+        });
+    </script>
+
+</body>
+</html>
+
